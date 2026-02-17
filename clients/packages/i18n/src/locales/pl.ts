@@ -1,0 +1,220 @@
+
+export default {
+    checkout: {
+        footer: {
+            poweredBy: 'Obsługiwane przez',
+            merchantOfRecord:
+                'To zamówienie jest przetwarzane przez naszego autoryzowanego sprzedawcę, Polar, który zajmuje się również zapytaniami dotyczącymi zamówień i zwrotami.',
+        },
+        form: {
+            email: 'E-mail',
+            cardholderName: 'Imię i nazwisko posiadacza karty',
+            purchasingAsBusiness: 'Kupuję jako firma',
+            businessName: 'Nazwa firmy',
+            billingAddress: {
+                label: 'Adres rozliczeniowy',
+                line1: 'Ulica i numer',
+                line2: 'Numer lokalu',
+                postalCode: 'Kod pocztowy',
+                city: 'Miasto',
+                country: 'Kraj',
+                state: 'Stan',
+                province: 'Prowincja',
+                stateProvince: 'Województwo / Stan',
+            },
+            taxId: 'NIP',
+            discountCode: 'Kod rabatowy',
+            optional: 'Opcjonalne',
+            apply: 'Zastosuj',
+            fieldRequired: 'To pole jest wymagane',
+        },
+        pricing: {
+            subtotal: 'Suma częściowa',
+            taxableAmount: 'Kwota opodatkowana',
+            taxes: 'Podatki',
+            free: 'Darmowe',
+            payWhatYouWant: 'Zapłać ile chcesz',
+            total: 'Suma',
+            everyInterval: {
+                day: {
+                    _mode: 'plural',
+                    '=1': 'Codziennie',
+                    '=2': 'Co drugi dzień',
+                    other: 'Co # dni',
+                },
+                week: {
+                    _mode: 'plural',
+                    '=1': 'Co tydzień',
+                    '=2': 'Co dwa tygodnie',
+                    other: 'Co # tygodni',
+                },
+                month: {
+                    _mode: 'plural',
+                    '=1': 'Co miesiąc',
+                    '=2': 'Co dwa miesiące',
+                    other: 'Co # miesięcy',
+                },
+                year: {
+                    _mode: 'plural',
+                    '=1': 'Co rok',
+                    '=2': 'Co dwa lata',
+                    other: 'Co # lat',
+                },
+            },
+            additionalMeteredUsage: 'Dodatkowe opłaty za zużycie',
+            perUnit: '/ jednostkę',
+            discount: {
+                duration: {
+                    months: {
+                        _mode: 'plural',
+                        '=1': 'przez pierwszy miesiąc',
+                        other: 'przez pierwsze # miesięcy',
+                    },
+                    years: {
+                        _mode: 'plural',
+                        '=1': 'przez pierwszy rok',
+                        other: 'przez pierwsze # lat',
+                    },
+                },
+            },
+        },
+        trial: {
+            ends: 'Okres próbny kończy się {endDate}',
+            duration: {
+                days: {
+                    _mode: 'plural',
+                    '=1': '# dzień próbny',
+                    other: '# dni próbnych',
+                },
+                weeks: {
+                    _mode: 'plural',
+                    '=1': '# tydzień próbny',
+                    other: '# tygodni próbnych',
+                },
+                months: {
+                    _mode: 'plural',
+                    '=1': '# miesiąc próbny',
+                    other: '# miesięcy próbnych',
+                },
+                years: {
+                    _mode: 'plural',
+                    '=1': '# rok próbny',
+                    other: '# lat próbnych',
+                },
+            },
+        },
+        pwywForm: {
+            label: 'Zaproponuj uczciwą cenę',
+            minimum: '{amount} minimum',
+            amountMinimum: 'Kwota musi wynosić co najmniej {min}',
+            amountFreeOrMinimum: 'Kwota musi wynosić {zero} lub co najmniej {min}',
+        },
+        productSwitcher: {
+            billedRecurring: 'Rozliczane {frequency}',
+            oneTimePurchase: 'Jednorazowy zakup',
+        },
+        card: {
+            included: 'Zawarte',
+        },
+        benefits: {
+            moreBenefits: {
+                _mode: 'plural',
+                '=1': '# korzyść więcej',
+                other: '# korzyści więcej',
+            },
+            showMoreBenefits: {
+                _mode: 'plural',
+                '=1': 'Pokaż # korzyść więcej',
+                other: 'Pokaż # korzyści więcej',
+            },
+            showLess: 'Pokaż mniej',
+            granting: 'Przyznawanie korzyści...',
+            requestNewInvite: 'Poproś o nowe zaproszenie',
+            retryIn: {
+                _mode: 'plural',
+                '=1': 'Spróbuj ponownie za # sekundę',
+                other: 'Spróbuj ponownie za # sekund',
+            },
+            connectNewAccount: 'Połącz nowe konto',
+            requestMyInvite: 'Poproś o moje zaproszenie',
+            github: {
+                connect: 'Połącz konto GitHub',
+                goTo: 'Przejdź do {repository}',
+                selectAccount: 'Wybierz konto GitHub',
+            },
+            discord: {
+                connect: 'Połącz konto Discord',
+                open: 'Otwórz Discord',
+                selectAccount: 'Wybierz konto Discord',
+            },
+            licenseKey: {
+                copy: 'Kopiuj',
+                copiedToClipboard: 'Skopiowano do schowka',
+                copiedToClipboardDescription: 'Klucz licencyjny został skopiowany do schowka',
+                loading: 'Ładowanie...',
+                status: 'Status',
+                statusGranted: 'Przyznano',
+                statusRevoked: 'Odwołano',
+                statusDisabled: 'Wyłączono',
+                usage: 'Użycie',
+                validations: 'Walidacje',
+                validatedAt: 'Zwalidowano',
+                neverValidated: 'Nigdy nie zwalidowano',
+                expiryDate: 'Data wygaśnięcia',
+                noExpiry: 'Bez wygaśnięcia',
+                activations: 'Aktywacje',
+                activationDeleted: 'Aktywacja klucza licencyjnego usunięta',
+                activationDeletedDescription: 'Aktywacja została pomyślnie usunięta',
+                activationDeactivationFailed: 'Nie udało się dezaktywować aktywacji',
+            },
+        },
+        confirmation: {
+            confirmPayment: 'Potwierdź płatność',
+            processingTitle: 'Przetwarzamy Twoje zamówienie',
+            successTitle: 'Twoje zamówienie zakończyło się sukcesem!',
+            failedTitle: 'Wystąpił problem podczas przetwarzania zamówienia',
+            processingDescription: 'Proszę czekać, trwa potwierdzanie płatności.',
+            successDescription:
+                'Teraz możesz korzystać z korzyści {product}.',
+            failedDescription: 'Spróbuj ponownie lub skontaktuj się z pomocą techniczną.',
+        },
+        loading: {
+            processingOrder: 'Przetwarzanie zamówienia...',
+            processingPayment: 'Przetwarzanie płatności',
+            paymentSuccessful: 'Płatność udana! Przygotowujemy Twoje produkty...',
+            confirmationTokenFailed:
+                'Nie udało się utworzyć tokena potwierdzenia, spróbuj ponownie później.',
+        },
+        cta: {
+            startTrial: 'Rozpocznij okres próbny',
+            subscribeNow: 'Subskrybuj teraz',
+            payNow: 'Zapłać teraz',
+            getFree: 'Pobierz za darmo',
+            paymentsUnavailable: 'Płatności są obecnie niedostępne',
+        },
+    },
+    intervals: {
+        short: {
+            day: 'dz',
+            week: 'tyg',
+            month: 'mies',
+            year: 'rok',
+        },
+    },
+    benefitTypes: {
+        license_keys: 'Klucze licencyjne',
+        github_repository: 'Dostęp do repozytorium GitHub',
+        discord: 'Zaproszenie na Discord',
+        downloadables: 'Pliki do pobrania',
+        custom: 'Niestandardowe',
+        meter_credit: 'Kredyty za zużycie',
+    },
+    ordinal: {
+        zero: '.',
+        one: '.',
+        two: '.',
+        few: '.',
+        many: '.',
+        other: '.',
+    },
+} as const
